@@ -7,14 +7,14 @@ I'm a OTP Karthus in League of Legends, here you can se my data:
 <!---LOL-STATS-START-HERE--->
 ### 📊 Stats of Karthus
 
-- **Maestry:** Nivel 136 — 1,765,271 puntos
-- **Rank (SoloQ):** Emerald IV — 84 LP (86W / 65L, 57.0% WR)
-- **Season SoloQ Karthus Winrate:** 57.9% (88W / 64L - 152 Games)
-- **Season Normals Karthus Winrate:** 52.2% (119W / 109L - 228 Games)
-- **Last Ranked Game:** 1d 19h 21m ago
-- **Last Normal Game:** 19h 25m ago
+- **Maestry:** Nivel 137 — 1,770,602 puntos
+- **Rank (SoloQ):** Emerald IV — 84 LP (87W / 66L, 56.9% WR)
+- **Season SoloQ Karthus Winrate:** 57.8% (89W / 65L - 154 Games)
+- **Season Normals Karthus Winrate:** 51.9% (120W / 111L - 231 Games)
+- **Last Ranked Game:** 12h 35m ago
+- **Last Normal Game:** 1h 51m ago
 
-_Last update · 2026-12-14 00:26 UTC_
+_Last update · 2026-12-15 05:59 UTC_
 <!---LOL-STATS-END-HERE--->
 
 # Abilities

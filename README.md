@@ -11,10 +11,10 @@ I'm a OTP Karthus in League of Legends, here you can se my data:
 - **Rank (SoloQ):** Emerald IV — 19 LP (88W / 70L, 55.7% WR)
 - **Season SoloQ Karthus Winrate:** 56.6% (90W / 69L - 159 Games)
 - **Season Normals Karthus Winrate:** 52.2% (120W / 110L - 230 Games)
-- **Last Ranked Game:** 1d 10h 40m ago
-- **Last Normal Game:** 18h 47m ago
+- **Last Ranked Game:** 2d 10h 49m ago
+- **Last Normal Game:** 1d 18h 56m ago
 
-_Last update · 2026-12-19 14:56 UTC_
+_Last update · 2026-12-20 15:05 UTC_
 <!---LOL-STATS-END-HERE--->
 
 # Abilities
